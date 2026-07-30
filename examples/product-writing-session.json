@@ -1,0 +1,23 @@
+{
+  "session_id": "product-writing-001",
+  "task_context": "正式作品说明材料 — AI 产品比赛",
+  "artifact_type": "document",
+  "messages": [
+    {
+      "role": "assistant",
+      "content": "本工具通过智能化能力赋能知识工作者，打造高效闭环，实现全面提升。"
+    },
+    {
+      "role": "user",
+      "content": "这个太 AI 了，也太虚了。痛点不痛，不像真实工作场景。正式作品说明要先讲真实工作摩擦，不要堆「赋能、闭环、智能化」这种词。"
+    },
+    {
+      "role": "assistant",
+      "content": "在过去半年的产品落地过程中，我们反复遇到一个具体问题：AI 重新生成的内容经常隐藏交付标准，导致团队需要大量人工返工。"
+    },
+    {
+      "role": "user",
+      "content": "这就对了，保持这个风格。痛点要真实，不要堆砌概念。"
+    }
+  ]
+}

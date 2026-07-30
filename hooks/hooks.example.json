@@ -1,0 +1,21 @@
+{
+  "_comment": "InStep Hook Configuration — copy to hooks.json and edit",
+  "enabled": false,
+  "base_dir": "",
+  "session_cap": 3,
+  "timeout_seconds": 10,
+  "allow_network": false,
+  "allow_root_instruction_edits": false,
+  "auto_promote": false,
+  "log_file": "",
+  "platforms": {
+    "claude-code": {
+      "enabled": false,
+      "hooks": ["on_user_prompt", "on_session_end"]
+    },
+    "qwen-code": {
+      "enabled": false,
+      "hooks": ["on_before_generate", "on_session_complete"]
+    }
+  }
+}

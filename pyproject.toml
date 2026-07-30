@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "instep"
+version = "2.0.0a1"
+description = "InStep — local-first work-compounding skill that captures corrections as evidence-backed episodes, recalls relevant learnings before similar tasks, and promotes repeated validated patterns into working rules."
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = [
+    "requests>=2.31.0",
+    "python-dotenv>=1.0.1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0"]
+
+[project.scripts]
+instep = "instep.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["instep*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

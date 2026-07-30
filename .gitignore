@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+.pytest_cache/
+
+# Environment
+.env
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# InStep memory data (do not commit local memory)
+memory/*.jsonl
+memory/*.json
+memory/archive/
+memory/aff*/
+
+# Competition submission artifacts
+InStep_Skill_Pack/
+InStep_Skill_Pack_*.md
+InStep_Skill_Pack_Submission.zip
+
+# Coze reference / platform exports
+_app_data_*/
+
+# Archive (historical experiments)
+archive/
+
+# Exceptions
+!memory/.gitkeep
+!config/
+!examples/

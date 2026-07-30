@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "storage_dir": "memory",
+  "default_scope": "project",
+  "automatic_capture": false,
+  "max_auto_candidates_per_session": 3,
+  "recall_top_k": 3,
+  "recall_max": 5,
+  "recall_threshold": 0.55,
+  "promotion_threshold": 0.75,
+  "minimum_support_for_promotion": 2,
+  "allow_headless_promotion": false,
+  "allow_root_instruction_edits": false,
+  "store_raw_artifacts": false,
+  "enable_llm": true,
+  "enable_hooks": false,
+  "stale_days": 90
+}

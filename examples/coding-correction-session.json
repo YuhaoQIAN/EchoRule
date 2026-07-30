@@ -1,0 +1,31 @@
+{
+  "session_id": "coding-correction-001",
+  "task_context": "重构认证模块",
+  "artifact_type": "code",
+  "messages": [
+    {
+      "role": "assistant",
+      "content": "I'll create a new authentication module from scratch with JWT support, session management, and OAuth2 integration."
+    },
+    {
+      "role": "user",
+      "content": "不要从头重建，先看看现有的 auth 模块有什么问题，在现有基础上改。记住这个：修改代码之前必须先检查现有文件。"
+    },
+    {
+      "role": "assistant",
+      "content": "Understood. Let me first review the existing auth module to identify the specific issues before making changes."
+    },
+    {
+      "role": "user",
+      "content": "对了。另外，不要把整个 auth 模块都重写，只改需要改的部分。"
+    },
+    {
+      "role": "assistant",
+      "content": "I've reviewed the existing auth.py. The main issues are: 1) token refresh doesn't handle expiry edge case, 2) session cleanup has a race condition. I'll fix only those two."
+    },
+    {
+      "role": "user",
+      "content": "很好，这个方向就对了。"
+    }
+  ]
+}
